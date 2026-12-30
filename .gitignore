@@ -27,6 +27,10 @@ __pycache__/
 checkpoints/
 saved_models/
 
+# Faz 5 nihai çıkarım (inference) dosyaları küçük boyutlu (~127 KB) olduğu için repoya dahil edilir
+!anomaly_model.keras
+!scaler.joblib
+
 # Jupyter Notebook
 .ipynb_checkpoints/
 

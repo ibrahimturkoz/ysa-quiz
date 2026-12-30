@@ -1,0 +1,31 @@
+{
+  "selected_model": "Model_C_Huber",
+  "selection_criterion": "lowest_val_reconstruction_mse",
+  "val_reconstruction_mse": 0.46396,
+  "threshold": 1.1949598950276266,
+  "threshold_method": "val_percentile_95",
+  "reconstruction_error_metric": "row_wise_mse",
+  "loss_function": {
+    "name": "Huber",
+    "parameters": {
+      "delta": 1.0
+    }
+  },
+  "feature_order": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "input_dim": 6,
+  "scaler_type": "StandardScaler",
+  "training_hyperparameters": {
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "epochs": 20,
+    "batch_size": 32,
+    "seed": 42
+  }
+}
